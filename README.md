@@ -1,15 +1,15 @@
 # MoarCharms
-A MelonLoader mod for the attorneylike visual novel "of the Devil" on steam. It aims to let the player input there own images into the game's streamingAssets folder to be used as charms in game.
+A MelonLoader mod for the attorneylike visual novel "of the Devil" on steam. It aims to let the player input their own images into the game's streamingAssets folder to be used as charms in game.
 
 # Setup
 
-1. Install MelonLoader from: https://melonwiki.xyz/#/ , install all requisites (Including dotnet 6.0 for il2cpp games), and set up it up for of the Devil.
+1. Install MelonLoader from: https://melonwiki.xyz/#/ , install all prerequisites (Including dotnet 6.0 for il2cpp games), and set up it up for of the Devil.
 
-2. Locate your game's installation folder (most likely located at C:\Program Files (x86)\Steam\steamapps\common\of the Devil)
+2. Locate your game's installation folder (most likely located at "C:\Program Files (x86)\Steam\steamapps\common\of the Devil" if you are on Windows).
 
-3. If you set up MelonLoader correctly, you should be able to see folders labeled "MelonLoader", "Mods", and "of the Devil_Data". If any are not visible, please retry the first step.
+3. If you set up MelonLoader correctly, you should be able to see folders labeled "MelonLoader", "Mods", and "of the Devil_Data". If any are not visible, please retry the first step. If "of the Devil_Data" is not there, verify integrity of the game files and/or try reinstalling the game fresh.
 
-4. Install the mod and extract "MoarCharms.dll" into your "Mods" folder.
+4. Install "MoarCharms.dll" from the latest release and put it into your "Mods" folder.
 
 5. Navigate to "of the Devil_Data". Inside, create a folder labeled "StreamingAssets" this is case sensitive.
 
